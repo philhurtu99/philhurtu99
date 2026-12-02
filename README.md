@@ -11,6 +11,8 @@ Full stack developer and audiovisual technician based in Montréal. I build web 
 - **[Itsgenygarts](https://github.com/philhurtu99/Itsgenygarts-portfolio)**: online shop in production with Stripe, Shippo and an Expo admin app. React, Express, PostgreSQL.
 - **[Mon Petit Uber](https://github.com/philhurtu99/Mon-Petit-Uber)**: e-commerce and delivery app with customer, employee and driver roles. React, TypeScript, Node.js.
 - **[Trading Platform](https://github.com/philhurtu99/Trading-Platform)**: real-time market data and technical indicators. FastAPI, TimescaleDB, React.
+- **[Kerouac Productions](https://kerouacproductions.studio)**: my studio's website with session booking, a plugin store, customer accounts and license keys, self-hosted with Docker and GitHub Actions. React, Express, PostgreSQL, Stripe.
+- **Bayan Accordion**: MIDI instrument plugin for macOS, Windows and Linux (AU/VST3). C++, JUCE.
 - **[Kerouac Technologies](https://github.com/philhurtu99/Kerouac-Technologies)**: website for my web development and IT business. React, Vite, Cloudflare.
 - **Audio tools**: [Mixbus Workflow Patches](https://github.com/philhurtu99/mixbus-workflow-patches), [Lazy Music](https://github.com/philhurtu99/omarchy-lazy-music), [Dark Studio theme](https://github.com/philhurtu99/mixbus-dark-studio-theme).
 
