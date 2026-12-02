@@ -48,7 +48,7 @@ I build web apps end to end, from the API to production on my own Linux server, 
     <td width="50%" valign="top">
       <h3 align="center">Bayan Accordion</h3>
       <p>MIDI instrument plugin for macOS, Windows and Linux, built for my studio.</p>
-      <p align="center"><a href="https://kerouacproductions.studio">Kerouac Productions</a></p>
+      <p align="center"><a href="https://kerouacproductions.studio/plugins/bayan-accordion">Plugin page</a></p>
       <p align="center"><img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" /> <img src="https://img.shields.io/badge/JUCE-8DC63F?style=flat-square" /> <img src="https://img.shields.io/badge/AU_·_VST3-444444?style=flat-square" /></p>
     </td>
   </tr>
