@@ -9,7 +9,7 @@
 <p>
   <a href="https://kerouactechnologies.ca"><img src="https://img.shields.io/badge/Kerouac_Technologies-kerouactechnologies.ca-0E1A2B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Kerouac Technologies" /></a>
   <a href="https://kerouacproductions.studio"><img src="https://img.shields.io/badge/Studio-kerouacproductions.studio-24364E?style=for-the-badge&logo=audiomack&logoColor=white" alt="Kerouac Productions" /></a>
-  <a href="https://www.linkedin.com/in/philippe-clément-864841338"><img src="https://img.shields.io/badge/LinkedIn-Philippe_Clément-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/philippeclementdev"><img src="https://img.shields.io/badge/LinkedIn-Philippe_Clément-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:philippe.clement1999@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
